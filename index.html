@@ -59,6 +59,35 @@
             }
         }
     </script>
+
+    <style id="elrabi3-branding-only">
+        /* Branding additions only: existing site logic and controls remain unchanged. */
+        body { background-color: #111827 !important; }
+        body::before {
+            content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+            background-image: url("./elrabi3-background.jpg");
+            background-repeat: no-repeat; background-position: center center;
+            background-size: min(88vmin, 920px); opacity: .20;
+        }
+        #elrabi3-company-title {
+            position: relative; z-index: 2; margin: 58px 0 20px; padding: 0 12px;
+            color: #fff; text-align: center; font-size: clamp(2rem, 5vw, 4rem);
+            line-height: 1.25; font-weight: 900; letter-spacing: .02em;
+            text-shadow: 0 3px 12px rgba(0,0,0,.9), 0 0 22px rgba(239,111,35,.55);
+        }
+        #elrabi3-signature {
+            position: relative; z-index: 2; width: 100%; padding: 28px 12px 22px;
+            text-align: center; color: #d4af37; font-family: "Brush Script MT",
+            "Segoe Script", cursive; font-size: clamp(2rem, 5vw, 3.2rem);
+            font-style: italic; font-weight: 700; letter-spacing: .06em;
+            text-shadow: 0 2px 5px rgba(0,0,0,.9), 0 0 12px rgba(212,175,55,.45);
+        }
+        @media (max-width: 640px) {
+            body::before { background-size: min(95vw, 620px); opacity: .16; }
+            #elrabi3-company-title { margin-top: 66px; }
+        }
+    </style>
+
 </head>
 
 <body class="bg-gray-900 text-white">
@@ -107,6 +136,8 @@
                     Update Cache
                 </button>
             </header>
+
+            <h1 id="elrabi3-company-title" dir="rtl">شركة الربيع</h1>
 
             <!-- PS Button -->
             <button id="pslogo">
@@ -430,6 +461,8 @@
             </div>
         </section>
     </main>
+
+    <footer id="elrabi3-signature" aria-label="Site signature">ziko gold hen</footer>
 
 
     <!-- Popups -->
